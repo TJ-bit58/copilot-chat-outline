@@ -1,5 +1,20 @@
 # Copilot Chat Outline
 
+**A read-only companion plugin that adds a conversation outline sidebar to Obsidian Copilot chat panels.**
+
+- Edge handle opens a side drawer listing all your messages
+- Click an entry to jump to that message; the current one is highlighted while scrolling
+- Resizable width, toggleable frosted-glass background with adjustable strength
+- Settings: default open state, width, frosted, handle visibility, highlighting
+- Multi-window (popout) support
+- Does not modify Copilot's files or internal APIs
+
+**Install:** Settings → Community plugins → Browse → search "Copilot Chat Outline".
+
+Requires Copilot 4.x (`copilot-chat-view` / `copilot-agent-chat-view`).
+
+---
+
 为 Obsidian Copilot 聊天面板增加一个「对话目录」侧栏的**只读补充插件**。不修改 Copilot 任何文件或内部 API。
 
 ## 功能
@@ -16,6 +31,8 @@
 1. 把本文件夹放到 `<vault>/.obsidian/plugins/copilot-chat-outline/`
 2. 重启 Obsidian
 3. 设置 → 第三方插件 → 已安装插件 → 启用「Copilot Chat Outline」
+
+> 也可以直接在「社区插件 → 浏览」里搜索安装。
 
 ## 使用
 
