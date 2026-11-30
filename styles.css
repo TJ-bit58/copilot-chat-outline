@@ -166,6 +166,6 @@
   font-weight: 500;
 }
 
-.is-hidden {
-  display: none !important;
+.copilot-chat-outline-toggle.is-hidden {
+  display: none;
 }
