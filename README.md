@@ -1,5 +1,7 @@
 # Copilot Chat Outline
 
+![Copilot Chat Outline — conversation outline for Copilot chat](docs/banner.svg)
+
 **A read-only companion plugin that adds a conversation outline sidebar to Obsidian Copilot chat panels.**
 
 - Edge handle opens a side drawer listing all your messages

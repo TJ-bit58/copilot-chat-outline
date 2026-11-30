@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Copilot Chat Outline — conversation outline for Copilot chat">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17172a"/>
+      <stop offset="0.6" stop-color="#251a3f"/>
+      <stop offset="1" stop-color="#3a1d63"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="240" rx="20" fill="url(#bg)"/>
+  <circle cx="980" cy="40" r="180" fill="#8b5cf6" opacity="0.16"/>
+
+  <!-- left: tagline -->
+  <text x="72" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">Conversation outline for Copilot chat</text>
+  <text x="74" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#c9c3e6">Jump between messages · resizable · frosted glass · multi-window</text>
+  <rect x="72" y="168" width="128" height="30" rx="15" fill="url(#accent)" opacity="0.9"/>
+  <text x="136" y="188" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">read-only</text>
+
+  <!-- right: chat + outline illustration -->
+  <g transform="translate(720,50)">
+    <rect x="0" y="0" width="300" height="140" rx="14" fill="#ffffff" opacity="0.08"/>
+    <rect x="0" y="0" width="300" height="140" rx="14" fill="none" stroke="#8b5cf6" stroke-opacity="0.4"/>
+    <rect x="18" y="22" width="170" height="11" rx="5.5" fill="#ffffff" opacity="0.5"/>
+    <rect x="18" y="44" width="210" height="9" rx="4.5" fill="#ffffff" opacity="0.26"/>
+    <rect x="18" y="64" width="140" height="9" rx="4.5" fill="#ffffff" opacity="0.26"/>
+    <rect x="56" y="88" width="196" height="11" rx="5.5" fill="#c084fc" opacity="0.6"/>
+    <rect x="18" y="110" width="180" height="9" rx="4.5" fill="#ffffff" opacity="0.26"/>
+
+    <rect x="238" y="14" width="50" height="112" rx="9" fill="#ffffff" opacity="0.14"/>
+    <rect x="238" y="14" width="50" height="112" rx="9" fill="none" stroke="#c084fc" stroke-opacity="0.5"/>
+    <circle cx="251" cy="36" r="3.5" fill="#c084fc"/><rect x="259" y="32.5" width="20" height="7" rx="3.5" fill="#ffffff" opacity="0.5"/>
+    <circle cx="251" cy="60" r="3.5" fill="#c084fc"/><rect x="259" y="56.5" width="20" height="7" rx="3.5" fill="#ffffff" opacity="0.5"/>
+    <circle cx="251" cy="84" r="3.5" fill="#c084fc"/><rect x="259" y="80.5" width="20" height="7" rx="3.5" fill="#ffffff" opacity="0.5"/>
+    <circle cx="251" cy="108" r="3.5" fill="#c084fc"/><rect x="259" y="104.5" width="20" height="7" rx="3.5" fill="#ffffff" opacity="0.5"/>
+  </g>
+</svg>
