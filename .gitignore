@@ -1,0 +1,10 @@
+# 本地设置与产物，不要进仓库
+data.json
+dist/
+
+# 依赖
+node_modules/
+
+# 系统
+.DS_Store
+Thumbs.db

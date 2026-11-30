@@ -1,0 +1,171 @@
+/* 全部选择器以 .copilot-chat-outline 命名空间隔离，不影响 Copilot 与其他界面 */
+
+.copilot-chat-outline-float {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+}
+
+/* 贴边把手：像原生侧栏的折叠标签，而不是浮在内容上的按钮 */
+.copilot-chat-outline-toggle {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: auto;
+  width: 20px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--background-modifier-border);
+  border-right: none;
+  border-radius: 6px 0 0 6px;
+  background: var(--background-secondary);
+  color: var(--text-faint);
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+.copilot-chat-outline-toggle:hover {
+  opacity: 1;
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+}
+
+/* 侧栏式面板：贴右边缘、全高、无浮层阴影，像原生分栏 */
+.copilot-chat-outline-panel {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 240px;
+  max-width: 70%;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  background: var(--background-secondary);
+  border-left: 1px solid var(--background-modifier-border);
+  transform: translateX(100%);
+  visibility: hidden;
+  transition: transform 0.18s ease, visibility 0.18s ease;
+  z-index: 41;
+}
+
+.copilot-chat-outline-panel.is-open {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+.copilot-chat-outline-header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 8px 8px 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  flex-shrink: 0;
+}
+
+.copilot-chat-outline-title {
+  flex: 1;
+  min-width: 0;
+  font-weight: 600;
+  font-size: var(--font-ui-medium);
+  color: var(--text-normal);
+}
+
+.copilot-chat-outline-close,
+.copilot-chat-outline-frost {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  padding: 0;
+}
+
+.copilot-chat-outline-close:hover,
+.copilot-chat-outline-frost:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.copilot-chat-outline-frost.is-on {
+  color: var(--text-accent);
+}
+
+/* 左侧拖动条 */
+.copilot-chat-outline-resizer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  cursor: col-resize;
+  z-index: 2;
+}
+
+.copilot-chat-outline-resizer:hover {
+  background: var(--background-modifier-border);
+}
+
+/* 磨砂背景（可切换 + 强度可调，默认关闭） */
+.copilot-chat-outline-panel.is-frosted {
+  background: color-mix(in srgb, var(--background-secondary) var(--frost-alpha, 62%), transparent);
+  -webkit-backdrop-filter: blur(var(--frost-blur, 18px)) saturate(var(--frost-sat, 1.3));
+  backdrop-filter: blur(var(--frost-blur, 18px)) saturate(var(--frost-sat, 1.3));
+  box-shadow: inset 0 0 0 1px var(--background-modifier-border);
+}
+
+.copilot-chat-outline-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 4px;
+}
+
+.copilot-chat-outline-empty {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  padding: 8px;
+  line-height: 1.5;
+}
+
+.copilot-chat-outline-ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.copilot-chat-outline-item {
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: var(--font-ui-small);
+  color: var(--text-normal);
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.copilot-chat-outline-item:hover {
+  background: var(--background-modifier-hover);
+}
+
+.copilot-chat-outline-item.is-active {
+  background: var(--background-modifier-hover);
+  color: var(--text-accent);
+  font-weight: 500;
+}
+
+.is-hidden {
+  display: none !important;
+}
