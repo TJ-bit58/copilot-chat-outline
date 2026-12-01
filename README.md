@@ -25,6 +25,16 @@
 
 Requires Copilot 4.x (`copilot-chat-view` / `copilot-agent-chat-view`).
 
+## Screenshots
+
+**Conversation outline**
+
+![Conversation outline](docs/screenshot-outline.png)
+
+**Settings**
+
+![Settings](docs/screenshot-settings.png)
+
 ---
 
 为 Obsidian Copilot 聊天面板增加一个「对话目录」侧栏的**只读补充插件**。不修改 Copilot 任何文件或内部 API。
